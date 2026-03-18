@@ -1,0 +1,17 @@
+*{
+    margin: 10%;
+    padding: 5%;
+    box-sizing: border-box;
+}
+.Login-Form{
+   
+    height: 100%;
+    width: 150%;
+}
+.Login-container{
+    height: 25vh;
+    width: 50vh;
+    align-content: center;
+    align-items: center;
+    background-image: initial;
+}
